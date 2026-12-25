@@ -1,0 +1,26 @@
+{
+  "name": "docker-cicd-pipeline",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts":    {
+  "lint": "htmlhint app/index.html",
+  "test": "html-validate app/index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/223mohammed/docker-cicd-pipeline.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/223mohammed/docker-cicd-pipeline/issues"
+  },
+  "homepage": "https://github.com/223mohammed/docker-cicd-pipeline#readme",
+  "devDependencies": {
+    "html-validate": "^11.30.0",
+    "htmlhint": "^1.9.2"
+  }
+}
